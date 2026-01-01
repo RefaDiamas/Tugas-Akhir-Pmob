@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1066271473442",
+    "firebase_url": "https://ta-destinasi-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "ta-destinasi",
+    "storage_bucket": "ta-destinasi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1066271473442:android:2931454a3e322ae110ef7b",
+        "android_client_info": {
+          "package_name": "com.dimas.tugas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBN97EOBByfVhs9EXsr8slg7NHtFBQhKgI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
